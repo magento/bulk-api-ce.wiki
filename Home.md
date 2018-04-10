@@ -1,4 +1,4 @@
-# 1. Phase 1: Introduction of Asynchronous Bulk API Endpoints
+Phase 1: Introduction of Asynchronous Bulk API Endpoints
 
 Phase 1 of the Bulk API project introduced new set of endpoints to the Magento which allow to trigger asynchronous operations via WebAPI.
 
