@@ -1,14 +1,14 @@
 ## Phase 2
 
 ### Community Proposed Improvements
-* Import-Export on top of Bulk API https://github.com/magento-engcom/bulk-api/wiki#5-importexport-on-top-of-bulk-api
-* Framework for writing the key-value data with the implementation in Redis https://app.zenhub.com/workspace/o/magento-engcom/bulk-api/issues/27
-* Upgrade of the Swagger UI https://github.com/magento/community-features/issues/10
-* Introduction of the Service Contracts which can process multiple entities at once https://app.zenhub.com/workspace/o/magento-engcom/bulk-api/issues/5
-* Performance optimizations for multiple entities at once. Events https://github.com/magento-engcom/bulk-api/wiki#6-events
-* Bulk API Status Search https://github.com/magento-engcom/bulk-api/wiki/Operations-Status-Search-API-Endpoint
-* Incremental Update https://github.com/magento-engcom/bulk-api/wiki#2-incremental-import
-* Partial Update, PATCH Web API Request https://github.com/magento-engcom/bulk-api/wiki#3-partial-updates
+1. Import-Export on top of Bulk API https://github.com/magento-engcom/bulk-api/wiki#5-importexport-on-top-of-bulk-api
+2. Framework for writing the key-value data with the implementation in Redis https://app.zenhub.com/workspace/o/magento-engcom/bulk-api/issues/27
+3. Upgrade of the Swagger UI https://github.com/magento/community-features/issues/10
+4. Introduction of the Service Contracts which can process multiple entities at once https://app.zenhub.com/workspace/o/magento-engcom/bulk-api/issues/5
+5. Performance optimizations for multiple entities at once. Events https://github.com/magento-engcom/bulk-api/wiki#6-events
+6. Bulk API Status Search https://github.com/magento-engcom/bulk-api/wiki/Operations-Status-Search-API-Endpoint
+7. Incremental Update https://github.com/magento-engcom/bulk-api/wiki#2-incremental-import
+8. Partial Update, PATCH Web API Request https://github.com/magento-engcom/bulk-api/wiki#3-partial-updates
 
 ### Architectural Improvements:
 1. topic should be mapped to the service contract name, not to the rest route
@@ -23,6 +23,6 @@
 9. bug: MySQL queue is not possible to use with Mass Consumer
 
 ### Product Improvements:
-* Support of PATCH operation in WebAPI framework
-* Support Web Hooks
-* Add support for missing service contracts: reviews, wishlist
+1. Support of PATCH operation in WebAPI framework
+2. Support Web Hooks
+3. Add support for missing service contracts: reviews, wishlist
