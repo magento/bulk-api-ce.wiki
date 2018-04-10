@@ -8,13 +8,13 @@ For example `POST rest/V1/product`
 - `rest/async/V1/product` which will store the request to the Message Queue
 - `rest/async/bulk/V1/product/save` which allows to accept multiple entities at once and store them as messages in Message Queue 
 
-## Asynchronous/Bulk API solves following problems:
+Asynchronous/Bulk API solves following problems:
 - have an API which accepts multiple products to be persisted a time
 - It must be possible for the client to send multiple Bulk API requests in parallel
 - It should be possible for Magento to process multiple Bulk API workers in parallel 
 - HTTP requests must complete quickly. Processing of bulk data is performed asynchronously.  
 
-# Phase 2: Improvement in performance of operations
+## Phase 2: Improvement in performance of operations
 
 ### 1. Service Contracts Accepting Multiple Entities
 
