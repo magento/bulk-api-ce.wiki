@@ -8,7 +8,8 @@
 5. [Performance optimizations for multiple entities at once. Group Events](https://github.com/magento/bulk-api-ce/wiki#5-group-events)
 6. [Bulk API Status Search](https://github.com/magento/bulk-api-ce/wiki/Operations-Status-Search-API-Endpoint) 
 7. [Incremental Update](https://github.com/magento/bulk-api-ce/wiki#2-incremental-import) 
-8. [Partial Update, PATCH Web API Request](https://github.com/magento/bulk-api-ce/wiki#3-partial-updates) 
+8. [Partial Update, PATCH Web API Request](https://github.com/magento/bulk-api-ce/wiki#3-partial-updates)
+9. [Status endpoint with properly typed response](https://app.zenhub.com/workspace/o/magento-engcom/bulk-api/issues/12)
 
 ### Product Improvements:
 1. [Architectural Improvements for Async Operations](https://github.com/magento/bulk-api-ce/wiki/Architectural-Improvements-for-Asynchronous-Operations)
