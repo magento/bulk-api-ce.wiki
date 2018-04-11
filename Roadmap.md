@@ -9,9 +9,9 @@
 6. [Bulk API Status Search](https://github.com/magento/bulk-api-ce/wiki/Operations-Status-Search-API-Endpoint) 
 7. [Incremental Update](https://github.com/magento/bulk-api-ce/wiki#2-incremental-import) 
 8. [Partial Update, PATCH Web API Request](https://github.com/magento/bulk-api-ce/wiki#3-partial-updates) 
-9. [Architectural Improvements for Async Operations](https://github.com/magento/bulk-api-ce/wiki/Architectural-Improvements-for-Asynchronous-Operations)
 
 ### Product Improvements:
+1. [Architectural Improvements for Async Operations](https://github.com/magento/bulk-api-ce/wiki/Architectural-Improvements-for-Asynchronous-Operations)
 1. Support of PATCH operation in WebAPI framework
 2. Support Web Hooks
 3. Add support for missing service contracts: reviews, wishlist
