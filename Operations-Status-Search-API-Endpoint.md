@@ -46,6 +46,10 @@ Result example:
 }
 ```
 
+### Use Case
+- for result code: we don't know success messages, but we need to know failed and what reasons
+- for all successful responses we want product ids back; one request to include more data
+- filter by date: find failed entities for only recent imports
 
 
 
