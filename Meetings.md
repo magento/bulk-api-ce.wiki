@@ -11,7 +11,7 @@
 * all review comments were fixed very fast, review feedback taken responsibly
 
 
-### What was bad?
+### What can be improved?
 * [ ] time for synchronization, timezones — *To Try* have 2 different meetings in differnt timezones
 * [ ] we had comments for pull requests with conflicting opinion from Magento team — *on @vrann to resolve*
 * [ ] more clarity on ideal timeline for Magento release to be hitting — what dates should we fit to get to release, it was not clear; projected date and roadmap — *@vrann*, put chart on where we should complete piece of work
