@@ -33,3 +33,5 @@
 * push statuses of jenkins to public
 
 ## Milestone Grooming April 11
+
+[![IMAGE ALT TEXT HERE](https://youtu.be/z0umYAsE-8k/0.jpg)](https://youtu.be/z0umYAsE-8k?t=11s)
