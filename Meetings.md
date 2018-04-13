@@ -14,7 +14,7 @@
 ### What was bad?
 * [ ] time for synchronization, timezones — *To Try* have 2 different meetings in differnt timezones
 * [ ] we had comments for pull requests with conflicting opinion from Magento team — *on @vrann to resolve*
-* [ ] more clarity on ideal timeline for Magento release to be hitting — what dates should we fit to get to release, it was not clear; projected date and roadmap — * on Eugene*, put chart on where we should complete piece of work
+* [ ] more clarity on ideal timeline for Magento release to be hitting — what dates should we fit to get to release, it was not clear; projected date and roadmap — *#vrann*, put chart on where we should complete piece of work
 * [ ] feedback from team members blocks development until you get it; - *To Try* reassigning issues might help — if you need feedback re-assign issue; use ZenHub more intensively; direct messages on slack about blocking issues
 * [ ] better cadence, more frequent demoes and checkins of work, demo work in progress — *on Eugene* to schedule
 * [ ] DoD should include testing and documentation, should we included as we go, not wait till the end — *on @vrann* provide documentation for community project; what is expectation for us for documentation; create tasks for documentation; document process for devdocs; separate branch for bulk api
