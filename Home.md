@@ -30,10 +30,10 @@ Additionally, instead of sending the whole entity if only one field changed, Bul
 
 ### 4. Asynchronous import
 
-Additionally, the Bulk API can be used to serve the Import / Export functionality. 
+Additionally, the Bulk API can be used to serve the Import functionality. 
 
 Pros:
-- solve the whole bunch of inconsistencies between import/export and current APIS
+- solve the whole bunch of inconsistencies between import and current APIS
 
 Cons:
 - Bulk API performance might be worse in comparison to importing export
