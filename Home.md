@@ -28,7 +28,7 @@ Support for incremental import should address the problem of the third-party sys
 
 Additionally, instead of sending the whole entity if only one field changed, Bulk API can support partial update to the entity. 
 
-### 4. Import/Export on Top of Bulk API
+### 4. Asynchronous import
 
 Additionally, the Bulk API can be used to serve the Import / Export functionality. 
 
